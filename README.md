@@ -106,7 +106,7 @@ An interactive filmmaking experience where creative decisions shape an original 
 </p>
 
 <p align="center">
-  <sub>001 - ∞</sub>
+  <sub>01 - ∞</sub>
 </p>
 
 

@@ -111,17 +111,6 @@ An interactive filmmaking experience where creative decisions shape an original 
 
 
 
-
-
-[🔗 View my TryHackMe profile](https://tryhackme.com/p/vanessa.ayer)
-
-
----
-
-> keep learning. keep building. 💪
-
----
-
 [![GitHub Streak](https://streak-stats.demolab.com?user=vanessa&theme=github-dark&card_width=1000&card_height=200&hide_total_contributions=true)](https://git.io/streak-stats)
 
 

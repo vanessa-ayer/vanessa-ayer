@@ -12,7 +12,7 @@ My background is in digital asset management and library and information science
 
 ---
 
-## 01 / projects
+## 1 / projects
 
 `APPLICATION`
 
@@ -38,7 +38,7 @@ An interactive filmmaking experience where creative decisions shape an original 
 
 ---
 
-## 02 / exploration
+## 2 / exploration
 
 <table>
 <tr>
@@ -67,7 +67,7 @@ An interactive filmmaking experience where creative decisions shape an original 
 
 ---
 
-## 03 / toolkit
+## 3 / toolkit
 
 <sub>DEVELOPMENT</sub>
 
@@ -89,7 +89,7 @@ An interactive filmmaking experience where creative decisions shape an original 
 
 ---
 
-## 04 / learning
+## 4 / learning
 
 | Area | Status |
 | :--- | :--- |
@@ -106,7 +106,7 @@ An interactive filmmaking experience where creative decisions shape an original 
 </p>
 
 <p align="center">
-  <sub>01 - ∞</sub>
+  <sub>1 - ∞</sub>
 </p>
 
 

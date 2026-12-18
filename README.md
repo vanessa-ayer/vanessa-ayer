@@ -14,17 +14,17 @@ My background is in digital asset management and library and information science
 
 ## projects
 
-`APPLICATION`
+`INTERACTIVE EXPERIENCE`
 
-### An Image Examined
+### Little by Little
 
-An interactive application exploring the structure, metadata, and technical characteristics of digital assets.
+*See how the little things add up.*
 
-`Python` `Streamlit` `Digital Asset Management`
+An interactive illustrated journal exploring the accumulation of everyday activities through data visualization, original artwork, and creative technology.
+
+`Python` `Streamlit` `Pillow` `Data Visualization`
 
 <sub>STATUS / IN DEVELOPMENT</sub>
-
-<br>
 
 `INTERACTIVE EXPERIENCE`
 

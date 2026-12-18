@@ -16,7 +16,7 @@ My background is in digital asset management and library and information science
 
 `APPLICATION`
 
-### Asset Anatomy
+### An Image Examined
 
 An interactive application exploring the structure, metadata, and technical characteristics of digital assets.
 

@@ -95,6 +95,7 @@ A visual research project informed by Scene Study.
 ![GitHub](https://img.shields.io/badge/GitHub-222222?style=flat-square&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-222222?style=flat-square&logo=linux&logoColor=white)
 ![CodePen](https://img.shields.io/badge/CodePen-222222?style=flat-square&logo=codepen&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-222222?style=flat-square&logo=githubactions&logoColor=white)
 
 <sub>CLOUD</sub>
 
@@ -134,12 +135,18 @@ A visual research project informed by Scene Study.
 
 ---
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vanessa-ayer&theme=github-dark&hide_border=true&card_width=700&hide_total_contributions=true" alt="GitHub contribution streak" />
-</p>
+
+## a little progress every day.
 
 <p align="center">
-  <sub>IMAGINE / DESIGN / BUILD</sub>
+  <img src="https://raw.githubusercontent.com/vanessa-ayer/vanessa-ayer/output/snake.svg" alt="Snake animation of my GitHub contributions" width="100%" />
+</p>
+
+---
+
+
+<p align="center">
+  <sub>imagine / design / build</sub>
 </p>
 
 

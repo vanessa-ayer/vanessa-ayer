@@ -1,4 +1,6 @@
 
+![Animated Rubik's Cube](./banner.gif)
+
 <!-- PROFILE INTRODUCTION -->
 
 # hi, i'm vanessa.

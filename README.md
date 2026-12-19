@@ -1,5 +1,4 @@
 
-![Animated Rubik's Cube](./banner.gif)
 
 <!-- PROFILE INTRODUCTION -->
 

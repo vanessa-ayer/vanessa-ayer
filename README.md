@@ -1,4 +1,5 @@
 
+<!-- PROFILE INTRODUCTION -->
 
 # hi, i'm vanessa.
 
@@ -12,29 +13,33 @@ My background is in digital asset management and library and information science
 
 ---
 
-## projects
+## currently building
 
-`INTERACTIVE EXPERIENCE`
+`RESEARCH TOOL`
 
-### Little by Little
+### Scene Study
 
-*See how the little things add up.*
+A research workspace for collecting, organizing, and analyzing scene-level information from film and television.
 
-An interactive illustrated journal exploring the accumulation of everyday activities through data visualization, original artwork, and creative technology.
+Exploring how structured data can help us better understand visual storytelling.
 
-`Python` `Streamlit` `Pillow` `Data Visualization`
+`Python` `Streamlit` `Metadata` `Information Design`
 
-<sub>STATUS / IN DEVELOPMENT</sub>
+<sub>IN DEVELOPMENT</sub>
 
-`INTERACTIVE EXPERIENCE`
+<br>
 
-### The Director's Chair
+`INTERACTIVE DATA VISUALIZATION`
 
-An interactive filmmaking experience where creative decisions shape an original fictional film concept.
+### The Haunting of Hill House
 
-`HTML` `CSS` `JavaScript` `Interactive Storytelling`
+An independent exploration of nonlinear storytelling, narrative structure, and character perspectives through interactive data visualization.
 
-<sub>STATUS / IN DEVELOPMENT</sub>
+A visual research project informed by Scene Study.
+
+`Data Visualization` `Narrative Analysis` `Interactive Storytelling`
+
+<sub>CONCEPT DEVELOPMENT</sub>
 
 ---
 
@@ -47,8 +52,9 @@ An interactive filmmaking experience where creative decisions shape an original 
 **Creative**
 
 - Creative coding
-- Interactive experiences
+- Interactive storytelling
 - Information design
+- Film & television
 - Experimental web projects
 
 </td>
@@ -58,7 +64,8 @@ An interactive filmmaking experience where creative decisions shape an original 
 
 - Application development
 - Data visualization
-- Digital asset management
+- Digital research tools
+- Metadata & information architecture
 - AI & automation
 
 </td>
@@ -67,25 +74,49 @@ An interactive filmmaking experience where creative decisions shape an original 
 
 ---
 
+
 ## toolkit
 
-<sub>DEVELOPMENT</sub>
+<sub>LANGUAGES & WEB DEVELOPMENT</sub>
 
 ![Python](https://img.shields.io/badge/Python-222222?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-222222?style=flat-square&logo=streamlit&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-222222?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-222222?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=white)
 
-<sub>ENVIRONMENT & VERSION CONTROL</sub>
+<sub>APPLICATION DEVELOPMENT</sub>
 
+![Streamlit](https://img.shields.io/badge/Streamlit-222222?style=flat-square&logo=streamlit&logoColor=white)
+
+<sub>DEVELOPMENT ENVIRONMENT</sub>
+
+![VS Code](https://img.shields.io/badge/VS_Code-222222?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-222222?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-222222?style=flat-square&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-222222?style=flat-square&logo=linux&logoColor=white)
+![CodePen](https://img.shields.io/badge/CodePen-222222?style=flat-square&logo=codepen&logoColor=white)
 
 <sub>CLOUD</sub>
 
 ![Azure](https://img.shields.io/badge/Azure-222222?style=flat-square)
+
+<sub>CURRENTLY EXPLORING</sub>
+
+![React](https://img.shields.io/badge/React-222222?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-222222?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-222222?style=flat-square&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-222222?style=flat-square&logo=nodedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-222222?style=flat-square&logo=tailwindcss&logoColor=white)
+![D3.js](https://img.shields.io/badge/D3.js-222222?style=flat-square&logo=d3&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-222222?style=flat-square&logo=sqlite&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-222222?style=flat-square&logo=pandas&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-222222?style=flat-square&logo=plotly&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-222222?style=flat-square&logo=threedotjs&logoColor=white)
+![Cytoscape.js](https://img.shields.io/badge/Cytoscape.js-222222?style=flat-square)
+![GSAP](https://img.shields.io/badge/GSAP-222222?style=flat-square&logo=gsap&logoColor=white)
+
+---
+
 
 ---
 
@@ -96,30 +127,20 @@ An interactive filmmaking experience where creative decisions shape an original 
 | Microsoft Azure Fundamentals (AZ-900) | `CERTIFIED` |
 | TryHackMe Pre-Security | `COMPLETED` |
 | Microsoft 365 Copilot & AI administration | `EXPLORING` |
+| Front-end development | `EXPLORING` |
+| Data visualization & information design | `EXPLORING` |
 | Software development & application architecture | `EXPLORING` |
 | User experience & interface design | `EXPLORING` |
 
 ---
 
 <p align="center">
-  <sub>IMAGINE / DESIGN / BUILD</sub>
+  <img src="https://streak-stats.demolab.com?user=vanessa-ayer&theme=github-dark&hide_border=true&card_width=700&hide_total_contributions=true" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <sub>1 - ∞</sub>
+  <sub>IMAGINE / DESIGN / BUILD</sub>
 </p>
-
-
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=vanessa&theme=github-dark&card_width=1000&card_height=200&hide_total_contributions=true)](https://git.io/streak-stats)
-
-
-
-
-
-
-
-
 
 
 

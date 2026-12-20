@@ -1,3 +1,4 @@
+[![color cube. — an interactive creative coding experiment](./banner.gif)](https://vanessa-ayer.github.io/color-cube/)
 
 
 <!-- PROFILE INTRODUCTION -->

@@ -3,7 +3,7 @@
 
 <!-- PROFILE INTRODUCTION -->
 
-# hi, i'm vanessa.
+<h1>hi, i'm vanessa <img src="./butterfly.gif" width="40" alt="Animated butterfly"></h1>
 
 **digital asset manager / creative developer / lifelong learner**
 

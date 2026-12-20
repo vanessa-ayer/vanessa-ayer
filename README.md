@@ -102,6 +102,7 @@ A visual research project informed by Scene Study.
 <sub>APPLICATION DEVELOPMENT</sub>
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-222222?style=flat-square&logo=streamlit&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-222222?style=flat-square&logo=threedotjs&logoColor=white)
 
 <sub>DEVELOPMENT ENVIRONMENT</sub>
 
@@ -127,7 +128,6 @@ A visual research project informed by Scene Study.
 ![SQLite](https://img.shields.io/badge/SQLite-222222?style=flat-square&logo=sqlite&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-222222?style=flat-square&logo=pandas&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-222222?style=flat-square&logo=plotly&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-222222?style=flat-square&logo=threedotjs&logoColor=white)
 ![Cytoscape.js](https://img.shields.io/badge/Cytoscape.js-222222?style=flat-square)
 ![GSAP](https://img.shields.io/badge/GSAP-222222?style=flat-square&logo=gsap&logoColor=white)
 

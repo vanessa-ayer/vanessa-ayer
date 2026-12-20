@@ -15,15 +15,27 @@ My background is in digital asset management and library and information science
 
 ---
 
-## currently building
+## projects
+
+`CREATIVE CODING`
+
+### color cube.
+
+A playful, pixelated 3D playground for exploring color and motion, creating custom palettes, and designing animated GitHub profile banners.
+
+`HTML` `CSS` `JavaScript` `Three.js`
+
+[Live experience](https://vanessa-ayer.github.io/color-cube/) · [Source code](https://github.com/vanessa-ayer/color-cube)
+
+<sub>RELEASED / DECEMBER 2026</sub>
+
+<br>
 
 `RESEARCH TOOL`
 
 ### Scene Study
 
 A research workspace for collecting, organizing, and analyzing scene-level information from film and television.
-
-Exploring how structured data can help us better understand visual storytelling.
 
 `Python` `Streamlit` `Metadata` `Information Design`
 
@@ -43,6 +55,7 @@ A visual research project informed by Scene Study.
 
 <sub>CONCEPT DEVELOPMENT</sub>
 
+---
 ---
 
 ## exploration

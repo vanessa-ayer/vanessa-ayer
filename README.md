@@ -19,7 +19,7 @@ My background is in digital asset management and library and information science
 
 `CREATIVE CODING`
 
-### color cube.
+<h3>color cube. <img src="./cube.png" width="30" alt="cube"></h3>
 
 A playful, pixelated 3D playground for exploring color and motion, creating custom palettes, and designing animated GitHub profile banners.
 
@@ -33,7 +33,7 @@ A playful, pixelated 3D playground for exploring color and motion, creating cust
 
 `RESEARCH TOOL`
 
-### Scene Study
+<h3>scene study <img src="./clapperboard.png" width="30" alt="Clapperboard"></h3>
 
 A research workspace for collecting, organizing, and analyzing scene-level information from film and television.
 
@@ -45,7 +45,7 @@ A research workspace for collecting, organizing, and analyzing scene-level infor
 
 `INTERACTIVE DATA VISUALIZATION`
 
-### The Haunting of Hill House
+<h3>The Haunting of Hill House <img src="./haunted-house.png" width="30" alt="Haunted house"></h3>
 
 An independent exploration of nonlinear storytelling, narrative structure, and character perspectives through interactive data visualization.
 

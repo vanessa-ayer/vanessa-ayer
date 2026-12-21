@@ -35,7 +35,7 @@ A playful, pixelated 3D playground for exploring color and motion, creating cust
 
 <h3>Scene Study <img src="./clapperboard.png" width="30" alt="Clapperboard"></h3>
 
-A research workspace for collecting, organizing, and analyzing scene-level information from film and television.
+A research workspace for collecting, organizing, and analyzing scene information from film and television.
 
 `Python` `Streamlit` `Metadata` `Information Design`
 

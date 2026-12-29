@@ -8,7 +8,6 @@
 **digital asset manager / creative developer / lifelong learner**
 
 Exploring the intersection of technology, design, and information science through interactive applications, creative experiments, and digital experiences.
-
 My background is in digital asset management and library and information science (MLIS). I enjoy making complex information more accessible, visual, and engaging through technology.
 
 *a collection of digital curiosities.*

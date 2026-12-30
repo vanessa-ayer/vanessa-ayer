@@ -32,7 +32,7 @@ A playful, pixelated 3D playground for exploring color and motion, creating cust
 
 `INTERACTIVE DATA VISUALIZATION`
 
-<h3>Season Signatures</h3>
+<h3>Season Signatures <img src="./season-signatures.png" width="30" alt="Season Signatures icon"></h3>
 
 An interactive sports data visualization that transforms NFL season data into animated visual narratives through custom season arcs, dynamic team colors, and editorial-inspired design.
 

@@ -28,6 +28,18 @@ A playful, pixelated 3D playground for exploring color and motion, creating cust
 
 <sub>RELEASED / DECEMBER 2026</sub>
 
+`INTERACTIVE DATA VISUALIZATION`
+
+<h3>Season Signatures</h3>
+
+An interactive sports data visualization that transforms NFL season data into animated visual narratives through custom season arcs, dynamic team colors, and editorial-inspired design.
+
+`Python` `Streamlit` `Data Visualization` `Data Storytelling`
+
+<sub>IN DEVELOPMENT</sub>
+
+<br>
+
 <br>
 
 `RESEARCH TOOL`
@@ -141,7 +153,7 @@ A visual research project informed by Scene Study.
 | :--- | :--- |
 | Microsoft Azure Fundamentals (AZ-900) | `CERTIFIED` |
 | TryHackMe Pre-Security | `COMPLETED` |
-| Microsoft 365 Copilot & AI administration | `EXPLORING` |
+| Microsoft 365 Copilot and Agent Administration Fundamentals (AB-900) | `CERTIFIED` |
 | Front-end development | `EXPLORING` |
 | Data visualization & information design | `EXPLORING` |
 | Software development & application architecture | `EXPLORING` |

@@ -28,6 +28,8 @@ A playful, pixelated 3D playground for exploring color and motion, creating cust
 
 <sub>RELEASED / DECEMBER 2026</sub>
 
+<br>
+
 `INTERACTIVE DATA VISUALIZATION`
 
 <h3>Season Signatures</h3>
@@ -37,8 +39,6 @@ An interactive sports data visualization that transforms NFL season data into an
 `Python` `Streamlit` `Data Visualization` `Data Storytelling`
 
 <sub>IN DEVELOPMENT</sub>
-
-<br>
 
 <br>
 
